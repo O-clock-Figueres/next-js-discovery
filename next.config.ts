@@ -1,7 +1,13 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
+  images: {
+    remotePatterns: [
+      new URL("https://www.sunny-delices.fr/**"),
+      new URL("http://sunnybakery.fr/**"),
+      new URL("https://img.freepik.com/photos-gratuite/**"),
+    ],
+  },
+}
 
-export default nextConfig;
+export default nextConfig
